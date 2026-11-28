@@ -1,0 +1,439 @@
+html {
+  scroll-padding-top: 80px;
+}
+
+body {
+  font-family: Inter, sans-serif;
+  background-color: #fafaf9;
+  color: #1e293b;
+}
+
+a {
+  text-decoration: none;
+}
+
+.top-bar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 80px;
+  background-color: white;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  z-index: 100;
+}
+
+.logo {
+  font-size: 26px;
+  font-weight: 700;
+  color: #1e293b;
+}
+
+.menu li {
+  margin-left: 30px;
+}
+
+.menu a {
+  line-height: 80px;
+  font-weight: 500;
+  color: #334155;
+}
+
+.menu a:hover {
+  color: #7c3aed;
+}
+
+.menu-box {
+  display: none;
+  position: fixed;
+  top: 80px;
+  left: 50%;
+  margin-left: -450px;
+  width: 900px;
+  padding: 25px;
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.properties-menu:hover .menu-box {
+  display: block;
+}
+
+.menu-box h5 {
+  font-size: 17px;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+.menu-box p {
+  color: #4b5563;
+  font-size: 15px;
+}
+
+.hero {
+  min-height: 100vh;
+  padding: 140px 0 60px 0;
+  background-image: linear-gradient(rgba(77, 23, 154, 0.8), rgba(89, 22, 139, 0.8)), url("https://storage.googleapis.com/uxpilot-auth.appspot.com/4a713135fa-60a8ac99fc66b07ce395.png");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  color: white;
+}
+
+.hero h1 {
+  font-size: 56px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.hero-text {
+  font-size: 20px;
+  color: #e5e7eb;
+  max-width: 650px;
+  margin: 0 auto 40px auto;
+}
+
+.search-box {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 25px;
+  background-color: white;
+  border-radius: 16px;
+  text-align: left;
+  color: #374151;
+}
+
+.main-button {
+  background-color: #7c3aed;
+  color: white;
+  padding: 12px 30px;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+.main-button:hover {
+  background-color: #6d28d9;
+  color: white;
+}
+
+.numbers {
+  max-width: 750px;
+  margin: 40px auto 0 auto;
+}
+
+.numbers h3 {
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.numbers p {
+  color: #ddd6fe;
+}
+
+.section {
+  padding: 80px 0;
+}
+
+.gray {
+  background-color: #f9fafb;
+}
+
+.heading {
+  margin-bottom: 50px;
+}
+
+.label {
+  display: inline-block;
+  padding: 6px 18px;
+  background-color: #f5f3ff;
+  border: 2px solid #ddd6fe;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 700;
+  color: #6d28d9;
+}
+
+.heading h2 {
+  margin-top: 15px;
+  font-size: 44px;
+  font-weight: 800;
+  color: #6d28d9;
+}
+
+.heading p {
+  font-size: 20px;
+  color: #4b5563;
+  max-width: 650px;
+  margin: 0 auto;
+}
+
+.house {
+  margin-bottom: 30px;
+  background-color: white;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.picture {
+  position: relative;
+}
+
+.picture img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+}
+
+.tag {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  padding: 4px 12px;
+  background-color: #7c3aed;
+  color: white;
+  border-radius: 20px;
+  font-size: 14px;
+}
+
+.green {
+  background-color: #16a34a;
+}
+
+.orange {
+  background-color: #d97706;
+}
+
+.photos {
+  position: absolute;
+  bottom: 15px;
+  left: 15px;
+  padding: 4px 12px;
+  background-color: rgba(0, 0, 0, 0.7);
+  color: white;
+  border-radius: 20px;
+  font-size: 14px;
+}
+
+.text {
+  padding: 20px;
+}
+
+.price {
+  font-size: 28px;
+  font-weight: 700;
+  color: #7c3aed;
+}
+
+.old-price {
+  text-decoration: line-through;
+}
+
+.details {
+  margin-top: 10px;
+  color: #4b5563;
+}
+
+.agent {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+}
+
+.small-button {
+  background-color: #ede9fe;
+  color: #7c3aed;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.small-button:hover {
+  background-color: #ddd6fe;
+  color: #7c3aed;
+}
+
+.service {
+  margin-bottom: 80px;
+}
+
+.service h3 {
+  font-size: 30px;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.service h5 {
+  margin-top: 20px;
+  font-weight: 600;
+}
+
+.service p {
+  color: #4b5563;
+}
+
+.service .main-button {
+  margin-top: 15px;
+}
+
+.service img {
+  width: 100%;
+  height: 380px;
+  object-fit: cover;
+  border-radius: 16px;
+}
+
+.big-number {
+  margin-top: 15px;
+  font-size: 18px;
+}
+
+.big-number b {
+  font-size: 26px;
+  color: #7c3aed;
+}
+
+.reviews {
+  background-color: #4c1d95;
+}
+
+.reviews .heading h2 {
+  color: white;
+}
+
+.reviews .heading p {
+  color: #ddd6fe;
+}
+
+.review {
+  margin-bottom: 25px;
+  padding: 30px;
+  background-color: white;
+  border-radius: 16px;
+  color: #374151;
+}
+
+.stars {
+  color: #f59e0b;
+}
+
+.stars span {
+  color: #4b5563;
+}
+
+.review img {
+  width: 56px;
+  height: 56px;
+  margin-right: 15px;
+  border-radius: 50%;
+}
+
+.review h5 {
+  font-size: 17px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.review p {
+  margin-bottom: 15px;
+}
+
+.questions {
+  max-width: 850px;
+  margin: 0 auto;
+}
+
+.question {
+  margin-bottom: 15px;
+  padding: 20px 25px;
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+.question summary {
+  font-size: 19px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.question p {
+  margin: 15px 0 0 0;
+  color: #4b5563;
+}
+
+.contact-box {
+  margin-bottom: 25px;
+  padding: 25px;
+  border: 2px solid #f3f4f6;
+  border-radius: 16px;
+  background-color: white;
+}
+
+.contact-box p {
+  color: #4b5563;
+  margin-bottom: 8px;
+}
+
+.contact-box a,
+.contact-box span {
+  color: #7c3aed;
+  font-weight: 600;
+}
+
+.info-box {
+  margin-bottom: 25px;
+  padding: 30px;
+  background-color: #f3f4f6;
+  border-radius: 16px;
+}
+
+.info-box p {
+  color: #4b5563;
+}
+
+.info-box a {
+  color: #4b5563;
+}
+
+.social-box {
+  margin-bottom: 25px;
+  padding: 30px;
+  background-color: #7c3aed;
+  border-radius: 16px;
+  color: white;
+}
+
+.social-box a {
+  display: block;
+  color: white;
+  margin-top: 8px;
+}
+
+.form-box {
+  padding: 35px;
+  border: 2px solid #f3f4f6;
+  border-radius: 16px;
+  background-color: white;
+}
+
+.footer {
+  padding: 40px 0 20px 0;
+  background-color: #4c1d95;
+  color: white;
+  text-align: center;
+}
+
+@media (max-width: 767px) {
+  .menu {
+    display: none !important;
+  }
+
+  .hero h1 {
+    font-size: 38px;
+  }
+
+  .heading h2 {
+    font-size: 32px;
+  }
+}
